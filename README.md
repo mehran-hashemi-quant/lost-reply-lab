@@ -65,7 +65,7 @@ Late execution is the hard one: looking once at the order list is not enough, be
 - A real journal file: a half-written last line is cut off, and damage in the middle stops the program.
 - The opposite test: with a wait that is too short, the double order **must** appear, and the audit must report it.
 
-While I wrote these tests, one of them found a real bug: a finished order number could be reused with another volume
+One of these tests found a real bug before publication: a finished order number could be reused with another volume
 and the client answered "done". It now refuses.
 
 ## Limits
@@ -83,4 +83,4 @@ I met this problem in my own trading software. In a seven-year simulated run wit
 [note 11](https://github.com/mehran-hashemi-quant/gold-research-notes/blob/main/notes/11-lost-replies.md).
 This repository is a separate clean version. None of that software's code is in it.
 
-Built by Mehran Hashemi with AI coding assistance (Claude). MIT licence. Not financial advice.
+Mehran Hashemi. MIT licence. Not financial advice.
