@@ -1,3 +1,5 @@
+![No reply. Send it again? Fault injection for order execution](cover.jpg)
+
 # Lost reply lab
 
 [![tests](https://github.com/mehran-hashemi-quant/lost-reply-lab/actions/workflows/tests.yml/badge.svg)](https://github.com/mehran-hashemi-quant/lost-reply-lab/actions/workflows/tests.yml)
